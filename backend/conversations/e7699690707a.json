@@ -1,0 +1,19 @@
+{
+  "id": "e7699690707a",
+  "context": "market",
+  "title": "Market Chat",
+  "summary": "Conversation saved (summary unavailable).",
+  "messages": [
+    {
+      "role": "model",
+      "text": "Ask me about a competitor's pricing or recent news."
+    },
+    {
+      "role": "user",
+      "text": "Create a SWOT analysis"
+    }
+  ],
+  "message_count": 2,
+  "timestamp": "2026-02-18T21:24:25.868724",
+  "user_email": "demo@marketmind.ai"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "e5c5cdf448bc",
+  "context": "campaigns",
+  "title": "Campaigns Chat",
+  "summary": "Conversation saved (summary unavailable).",
+  "messages": [
+    {
+      "role": "user",
+      "text": "i made a vampire game how to start a campaign"
+    }
+  ],
+  "message_count": 1,
+  "timestamp": "2026-02-18T15:23:16.339380"
+}

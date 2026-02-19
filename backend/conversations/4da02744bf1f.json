@@ -1,0 +1,14 @@
+{
+  "id": "4da02744bf1f",
+  "context": "campaigns",
+  "title": "Campaigns Chat",
+  "summary": "Conversation saved (summary unavailable).",
+  "messages": [
+    {
+      "role": "user",
+      "text": "hey"
+    }
+  ],
+  "message_count": 1,
+  "timestamp": "2026-02-18T15:29:02.419032"
+}

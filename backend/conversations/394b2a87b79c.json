@@ -1,0 +1,19 @@
+{
+  "id": "394b2a87b79c",
+  "context": "campaigns",
+  "title": "Campaign Generation",
+  "summary": "Generated 3 Campaigns",
+  "messages": [
+    {
+      "role": "user",
+      "text": "Generate campaigns for , Audience: AI developers, Goal: Increase awareness"
+    },
+    {
+      "role": "model",
+      "text": "{\n  \"campaigns\": [\n    {\n      \"id\": 1,\n      \"title\": \"AI Innovators Unite\",\n      \"type\": \"Social\",\n      \"status\": \"Draft\",\n      \"conversion\": \"\\u2014\",\n      \"summary\": \"This campaign targets AI developers through social media platforms, focusing on showcasing the latest advancements and innovations in the field. By creating engaging content and encouraging user-generated posts, we can build a community around our product and increase awareness among the target audience. This approach works because AI developers are highly active on social media and are likely to share and discuss new developments with their peers.\",\n      \"channels\": [\n        \"Twitter\",\n        \"LinkedIn\"\n      ]\n    },\n    {\n      \"id\": 2,\n      \"title\": \"DevConnect\",\n      \"type\": \"Content\",\n      \"status\": \"Draft\",\n      \"conversion\": \"\\u2014\",\n      \"summary\": \"This campaign involves creating informative blog posts, whitepapers, and case studies that highlight the benefits and applications of our product in AI development. By providing valuable and relevant content, we can establish our brand as a thought leader in the industry and increase awareness among AI developers. This approach works because AI developers are constantly looking for new information and insights to improve their skills and stay up-to-date with the latest trends.\",\n      \"channels\": [\n        \"Company Blog\",\n        \"Medium\"\n      ]\n    },\n    {\n      \"id\": 3,\n      \"title\": \"AI Accelerator\",\n      \"type\": \"In-App\",\n      \"status\": \"Draft\",\n      \"conversion\": \"\\u2014\",\n      \"summary\": \"This campaign involves partnering with popular AI development platforms and tools to offer exclusive integrations, discounts, or promotions to their users. By providing value to AI developers within the platforms they already use, we can increase awareness and drive adoption of our product. This approach works because AI developers are more likely to try new tools and products that are recommended by platforms they trust.\",\n      \"channels\": [\n        \"GitHub\",\n        \"AWS\"\n      ]\n    }\n  ]\n}"
+    }
+  ],
+  "message_count": 2,
+  "timestamp": "2026-02-19T10:20:21.463881",
+  "user_email": "test@gmail.com"
+}

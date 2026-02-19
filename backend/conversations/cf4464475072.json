@@ -1,0 +1,14 @@
+{
+  "id": "cf4464475072",
+  "context": "campaigns",
+  "title": "TaskFlow 3-Step Email Campaign",
+  "summary": "The user requested a 3-step email campaign to promote a new project management SaaS tool named TaskFlow.",
+  "messages": [
+    {
+      "role": "user",
+      "text": "Create a 3-step email campaign for a new project management SaaS tool called TaskFlow"
+    }
+  ],
+  "message_count": 1,
+  "timestamp": "2026-02-18T14:43:13.666582"
+}

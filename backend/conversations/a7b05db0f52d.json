@@ -1,0 +1,18 @@
+{
+  "id": "a7b05db0f52d",
+  "context": "campaigns",
+  "title": "Clarifying \"5-Star\" Campaign Goals",
+  "summary": "The user requested to start a new \"5-star\" campaign. The AI acknowledged the request but deemed \"5-star\" too vague, deciding that the user must first provide the campaign's core objective, product/service, and target audience before a strategy can be developed.",
+  "messages": [
+    {
+      "role": "user",
+      "text": "hey aika i want to start a new campaign like 5 star"
+    },
+    {
+      "role": "model",
+      "text": "Understood, Sir. \"Like 5-star\" is an excellent aspiration for a campaign, but it can mean many things. To build a concise, strategic, and actionable plan, I need a little more clarity.\n\nPlease tell me:\n\n*   **What is the core objective of this \"5-star\" campaign?** (e.g., drive new sales, boost reputation, launch a premium product, generate more 5-star reviews, enhance customer loyalty?)\n*   **What product or service is this campaign for?**\n*   **Who is your primary target audience?**\n\nOnce I have this, I can craft a focused strategy."
+    }
+  ],
+  "message_count": 2,
+  "timestamp": "2026-02-18T14:46:26.022503"
+}

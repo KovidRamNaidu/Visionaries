@@ -1,0 +1,14 @@
+{
+  "id": "29344722264f",
+  "context": "campaigns",
+  "title": "New 5-Star Campaign Request",
+  "summary": "The user informed Aika they want to start a new campaign, providing \"like 5 star\" as an example. No decisions were made in this initial exchange.",
+  "messages": [
+    {
+      "role": "user",
+      "text": "hey aika i want to start a new campaign like 5 star"
+    }
+  ],
+  "message_count": 1,
+  "timestamp": "2026-02-18T14:46:11.409937"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2076811471ee",
+  "context": "campaigns",
+  "title": "Campaigns Chat",
+  "summary": "Conversation saved (summary unavailable).",
+  "messages": [
+    {
+      "role": "user",
+      "text": "see i made a vampire game how to promote it and start a campaign"
+    },
+    {
+      "role": "model",
+      "text": "\u26a0\ufe0f API rate limit reached. Please wait a moment before sending more messages. The input will unlock automatically."
+    }
+  ],
+  "message_count": 2,
+  "timestamp": "2026-02-18T15:22:21.149016"
+}

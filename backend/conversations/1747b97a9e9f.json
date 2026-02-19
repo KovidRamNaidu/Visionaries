@@ -1,0 +1,19 @@
+{
+  "id": "1747b97a9e9f",
+  "context": "market",
+  "title": "Market Chat",
+  "summary": "Conversation saved (summary unavailable).",
+  "messages": [
+    {
+      "role": "user",
+      "text": "Hello, test message"
+    },
+    {
+      "role": "model",
+      "text": "Sir, this is a test confirmation. I'm online and ready to provide competitive intelligence analysis for NexGen Interactive, focusing on the gaming and interactive entertainment industry. I'll be monitoring market trends, tracking competitors, and identifying opportunities to enhance our strategic positioning. Please let me know how I can assist you today, Sir."
+    }
+  ],
+  "message_count": 2,
+  "timestamp": "2026-02-18T21:51:40.434363",
+  "user_email": "demo@marketmind.ai"
+}

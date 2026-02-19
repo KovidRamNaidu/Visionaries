@@ -1,0 +1,19 @@
+{
+  "id": "2eb2d628aebe",
+  "context": "campaigns",
+  "title": "Campaign Generation",
+  "summary": "Generated 3 Campaigns",
+  "messages": [
+    {
+      "role": "user",
+      "text": "Generate campaigns for Aika System, Audience: Developers, Goal: Awareness"
+    },
+    {
+      "role": "model",
+      "text": "{\n  \"campaigns\": [\n    {\n      \"id\": 1,\n      \"title\": \"DevSpark\",\n      \"type\": \"Content\",\n      \"status\": \"Draft\",\n      \"conversion\": \"\\u2014\",\n      \"summary\": \"This campaign aims to generate awareness about the Aika System by creating informative blog posts, tutorials, and guides that cater to the needs of developers. By providing valuable content, we can establish the Aika System as a thought leader in the industry, driving engagement and interest among the target audience. This approach works well for developers as they are often eager to learn and stay updated on the latest technologies.\",\n      \"channels\": [\n        \"Website\",\n        \"Medium\"\n      ]\n    },\n    {\n      \"id\": 2,\n      \"title\": \"CodeChallenge\",\n      \"type\": \"Social\",\n      \"status\": \"Draft\",\n      \"conversion\": \"\\u2014\",\n      \"summary\": \"This campaign involves hosting coding challenges and hackathons on social media platforms, where developers can participate and showcase their skills using the Aika System. By leveraging the competitive spirit of developers, we can generate buzz and increase awareness about the product. This approach works well for developers as they are often motivated by the opportunity to demonstrate their expertise and learn from others.\",\n      \"channels\": [\n        \"Twitter\",\n        \"LinkedIn\"\n      ]\n    },\n    {\n      \"id\": 3,\n      \"title\": \"DevConnect\",\n      \"type\": \"Email\",\n      \"status\": \"Draft\",\n      \"conversion\": \"\\u2014\",\n      \"summary\": \"This campaign focuses on building a community of developers around the Aika System by creating a newsletter that provides exclusive updates, tips, and resources. By nurturing a sense of belonging and providing value to the subscribers, we can increase awareness and drive engagement among the target audience. This approach works well for developers as they often appreciate personalized communication and tailored content that addresses their specific needs and interests.\",\n      \"channels\": [\n        \"Email Newsletter\",\n        \"GitHub\"\n      ]\n    }\n  ]\n}"
+    }
+  ],
+  "message_count": 2,
+  "timestamp": "2026-02-19T10:34:20.773938",
+  "user_email": "test@gmail.com"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ee7060be8ca5",
+  "context": "campaigns",
+  "title": "Campaigns Chat",
+  "summary": "Conversation saved (summary unavailable).",
+  "messages": [
+    {
+      "role": "user",
+      "text": "hey"
+    },
+    {
+      "role": "model",
+      "text": "Sir, welcome to MarketMind. I'm here to help you craft a winning marketing campaign for NexGen Interactive. What specific goals or objectives would you like to focus on? Are you looking to:\n\n* Promote a new game launch?\n* Grow your cloud gaming subscription service?\n* Engage with the esports community?\n* Something else?\n\nLet me know, and I'll start strategizing with you."
+    }
+  ],
+  "message_count": 2,
+  "timestamp": "2026-02-18T15:29:23.546815"
+}

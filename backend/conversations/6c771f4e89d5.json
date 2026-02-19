@@ -1,0 +1,15 @@
+{
+  "id": "6c771f4e89d5",
+  "context": "market",
+  "title": "Market Chat",
+  "summary": "Conversation saved (summary unavailable).",
+  "messages": [
+    {
+      "role": "user",
+      "text": "Hello, test message"
+    }
+  ],
+  "message_count": 1,
+  "timestamp": "2026-02-18T21:50:32.372728",
+  "user_email": "demo@marketmind.ai"
+}

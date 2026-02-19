@@ -1,0 +1,15 @@
+{
+  "id": "319c6fc25089",
+  "context": "market",
+  "title": "Market Trends Analysis",
+  "summary": "The conversation consisted solely of the user requesting an analysis of current market trends. No discussion or decision followed this initial request.",
+  "messages": [
+    {
+      "role": "user",
+      "text": "Analyze current market trends"
+    }
+  ],
+  "message_count": 1,
+  "timestamp": "2026-02-18T21:23:50.863465",
+  "user_email": "demo@marketmind.ai"
+}

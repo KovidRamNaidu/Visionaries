@@ -1,0 +1,19 @@
+{
+  "id": "2ce2cc63c397",
+  "context": "revenue",
+  "title": "Uploaded Data",
+  "summary": "Discussed uploaded, data, sir. AI covered: Sir, the uploaded data appears to be a corrigendum (correction notice) from the Government of India, Ministry of Railway\u2026 (2 messages)",
+  "messages": [
+    {
+      "role": "user",
+      "text": "what is my uploaded data?"
+    },
+    {
+      "role": "model",
+      "text": "Sir, the uploaded data appears to be a corrigendum (correction notice) from the Government of India, Ministry of Railways, regarding a recruitment notification for various non-technical posts. The document outlines revised timelines for online submission of applications, modification windows, and scribe registration. It seems unrelated to your gaming industry context, specifically your vampire game. Would you like me to help you understand how this information might be relevant to your marketing campaigns or sales pitches, Sir?"
+    }
+  ],
+  "message_count": 2,
+  "timestamp": "2026-02-19T10:24:51.777777",
+  "user_email": "test@gmail.com"
+}

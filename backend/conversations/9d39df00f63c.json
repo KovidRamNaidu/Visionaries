@@ -1,0 +1,15 @@
+{
+  "id": "9d39df00f63c",
+  "context": "market",
+  "title": "Market Chat",
+  "summary": "Conversation saved (summary unavailable).",
+  "messages": [
+    {
+      "role": "user",
+      "text": "Create a SWOT analysis"
+    }
+  ],
+  "message_count": 1,
+  "timestamp": "2026-02-18T21:29:48.929745",
+  "user_email": "demo@marketmind.ai"
+}
